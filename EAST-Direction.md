@@ -15,13 +15,13 @@ For example,
 * **Feedback 2:** If the option is 2, then the user made the best end to the story with some good amount of money in his account. He will earn $9500 and will be able to return home for paying off debts. 
 * **Feedback 3:** If the user makes a decision of choosing 3, he would be able to earn a promotion, and he will discover a 3rd best ending to the story. In the end, he would be able to earn $5600 just because of the courage that makes him do so.
 
+***
+
 ## SALESMAN
 If the user becomes a salesman, his job will be to sell the company’s products at a good price by giving door-to-door service to its customers. The game
 begins when the player met one of his clients that initially shows great interest in the product, and asks him to come inside his basement to know more about it. Here the user is asked a question if he really wants to go down to the basement or refuse it and walk away. After making the decision of going inside the house, the user notices that the basement is too dark, and shockingly saw the customer holding a knife. Here the story takes an unexpected turn, and the player too will be surprised by such a situation. In order to return home safely, and by the thought of clearing off debts, the user has to make some quick and serious decisions here.
 
 **Decision 1: Fight** 
-
-***
 
 If the user makes such a decision, he would engage himself in a physical fight with the person who earlier seems a customer to him. As soon the user hits the person, the knife falls down to the floor, and you quickly react by throwing it away. Now you hear a police siren, and the thought of taking him to custody comes to your mind. Here the user is again asked a question whether he wants to arrest him or run away.
 * **1. Arrest him:** As soon you took him to your custody, you yelled at police, and thankfully some arrive soon after. After that, you came to know that
@@ -33,7 +33,5 @@ you could have done better by making the other decision. So the money he made ex
 makes 2700 dollars in total. 
 
 **Decision 2: Flee**
-
-***
 
 If the user makes this decision, he would be running away from the house of the customer. Being horrified and scared, he would be unable to explain this situation to his office colleagues and his boss. Unfortunately, you were fired from the company as you failed to sell enough products. The game gives the player feedback that it was a moderate ending and you could have done better by making the other decision. He will be able to earn only $2700.
