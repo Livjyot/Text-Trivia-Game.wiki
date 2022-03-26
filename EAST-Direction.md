@@ -8,5 +8,9 @@ Then the user is given three options to choose from:
 * **Option 2**: Continue working diligently
 * **Option 3**: Ask for a promotion instead
 
-After entering and confirming the number input “1, 2 or 3”, the game gives the player different kinds of feedback and details according to the options they choose to proceed in the game. Feedback would be based upon his decision made by the choosing above option. For example,  Feedback 1: If the chosen option is 1, this indicates that the user made a bad decision, and it will be a bad end to the story having no money left in his balance. Overall, the money status will be $0.  Feedback 2: If the option is 2, then the user made the best end to the story with some good amount of money in his account. He will earn $9500 and will be able to return home for paying off debts.  Feedback 3: If the user makes a decision of choosing 3, he would be able
-to earn a promotion, and he will discover a 3rd best ending to the story. In the end, he would be able to earn $5600 just because of the courage that makes him do so.
+After entering and confirming the number input “1, 2 or 3”, the game gives the player different kinds of feedback and details according to the options they choose to proceed in the game. Feedback would be based upon his decision made by the choosing above option. 
+
+For example, 
+* **Feedback 1:** If the chosen option is 1, this indicates that the user made a bad decision, and it will be a bad end to the story having no money left in his balance. Overall, the money status will be $0.
+* **Feedback 2:** If the option is 2, then the user made the best end to the story with some good amount of money in his account. He will earn $9500 and will be able to return home for paying off debts. 
+* **Feedback 3:** If the user makes a decision of choosing 3, he would be able to earn a promotion, and he will discover a 3rd best ending to the story. In the end, he would be able to earn $5600 just because of the courage that makes him do so.
