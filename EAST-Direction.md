@@ -21,10 +21,10 @@ begins when the player met one of his clients that initially shows great interes
 
 **Decision 1: Fight** 
 If the user makes such a decision, he would engage himself in a physical fight with the person who earlier seems a customer to him. As soon the user hits the person, the knife falls down to the floor, and you quickly react by throwing it away. Now you hear a police siren, and the thought of taking him to custody comes to your mind. Here the user is again asked a question whether he wants to arrest him or run away.
-** Arrest him:** As soon you took him to your custody, you yelled at police, and thankfully some arrive soon after. After that, you came to know that
+* **1. Arrest him:** As soon you took him to your custody, you yelled at police, and thankfully some arrive soon after. After that, you came to know that
 he was a suspected killer. Now the user is being rewarded for showing his courage against that person, and it leads to 2
 nd the best ending to the story. Money earned will be 7500 dollars. 
-**2. Runaway:** If you choose to run away from the person, you ran away from his basement and after that, you didn’t get to know who the person
+* **2. Runaway:** If you choose to run away from the person, you ran away from his basement and after that, you didn’t get to know who the person
 really was. Also being scared, you were unable to explain this situation to your members and your boss. Unfortunately, you were fired from the company as you failed to sell enough products. The game gives the player feedback that it was an unexpected and moderate ending and
 you could have done better by making the other decision. So the money he made extra by becoming a salesman will be only $700 which
 makes 2700 dollars in total. 
