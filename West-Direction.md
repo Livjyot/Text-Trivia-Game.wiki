@@ -18,3 +18,13 @@ Of -$1000 instead of credit. You go home with a heavy heart and the game respond
 earning of only 2700 dollars. 
 
 * **George:** If the user becomes friends with George, he will be able to know that George proves to be an interesting person. But he was rather successful as he comes from a wealthy family. You gradually begin to realize that being with him led you to spend a lot of money. So you decide to become friends with Anderson instead.
+
+***
+## COWBOY
+
+After reaching out to the ranch owner of the village, he agrees to hire you, and now, you are assigned as a village cowboy who will help the herd cows during the day and will sleep outside at night in order to protect the village. This job is tough but rewarding at the same time. After becoming so tired, you kept on thinking that you should quit the job but the thought of earning money makes you forget it. Observing for a few days, your boss gives you two options and you have to type “1” or “2” to make the decision.
+* **1. Quit Job:** If you choose this option, you will quit the job, and will leave with only choices i.e., to continue as a farmer or start your journey again. The game gives feedback to the user that it was a moderate decision and the end of the story was not good as the user earns only $2000 in
+total. 
+* **2. Remain Cowboy:** As it was a tough job, and you tried your best but shockingly met with an accident while riding a horse, and unfortunately your
+leg was broken. Unwilling your boss fires you to cover the cost of your medical bills and you realize that this job was not for you. You return with a
+broken leg and a broken dream. The game gives feedback to the user that it was not a good decision of continuing the job. The earned money was spent on your treatment, so in the end, you were left with only 2300 dollars.
