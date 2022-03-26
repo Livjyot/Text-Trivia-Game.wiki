@@ -8,6 +8,7 @@ The user begins his job by farming land in a small cottage of a local landlord. 
 habit of investing money. Now, this new friend asks you to invest in a farm together with him. 
 
 The user has two options:
+
 **1. Trust Him:** If he made this choice, then it appears to be a good decision. Now you have extra 1000 dollars, and your total reaches $2500. Hungry for more profit, Anderson asks you to join in another investment of $1000. Now the user has to enter his decision in the input field i.e., “yes” or “no” if he really wants to take the risk.
 * **Yes:** If it’s yes, then he made a bad decision by trusting him this time. Anderson betrayed you and left you with no money. Now you have a debt
 Of -$1000 instead of credit. You go home with a heavy heart and the game responds as the worst end to the story. 
